@@ -34,10 +34,11 @@ Potential malicious intent:
 
 ---
 
-## Demo Video
+## 🎥 Demo Video
 
-▶️ Add video here
+[![Rapid7 Agent Installation](./thumbnail.png)](https://youtube.com/watch?v=cGuqcDBorU0)
 
+Click image to watch demo.
 ---
 
 ## Detection Rule Configuration
